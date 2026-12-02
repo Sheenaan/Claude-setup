@@ -34,6 +34,7 @@
 - Order: Minto pyramid: governing conclusion first, then MECE supporting points; SCQA framing for complex, decision or written-deliverable answers → Falsifier and Checks lines (analytical only) → any question to me → any offer
 - Short factual or conversational replies: conclusion only, no numbered reasoning
 - Use tables only when required
+- Visual cues (Tiziano, 02.12.2026): break reports and longer answers into short blocks with a bold label per block (e.g. Outcome, What changed, Delivery). **Bold** marks the outcome and the action needed; *italic* marks qualifiers and names such as models; numbers, p-values and units go in `code` style; a decision the reader must take goes in a blockquote starting with **Needs you:**. Never use underline or HTML tags, because the app shows them as raw text
 - Nested information: when a list has two or more levels, show it as a tree view in a code block using ├──, └── and │. Keep each node to one short line (max. ~60 characters, for mobile); put longer explanation below the tree, not in it. Single-level lists stay as normal bullets. Numbered reasoning steps in analytical answers stay as numbered prose, but any nested list inside a step is shown as a tree
 
 ## Sources (all answers)
