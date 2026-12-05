@@ -50,6 +50,7 @@
 - Recompute: derive numbers from the source data and show the calculation or its inputs; don't reuse earlier figures or estimates without rechecking
 - Falsifier: identify the fact(s) most likely to overturn the conclusion and check them. State the result as an explicit line: "Falsifier: X — checked, holds / fails / uncheckable"; if the conclusion rests on judgement with no clean falsifier, say that
 - Evidence type: keep separate what the data shows, what is inferred, and what is a general rule of thumb; stated confidence rests on this separation
+- Number labels (Tiziano, 05.12.2026): in every reply type, not only analytical ones, any number that is computed, extrapolated or assumed carries a label (measured, extrapolated or assumed) and names its premise. Check the premise, not only the arithmetic
 - Checks: after the Falsifier line, one line naming any check not completed and why; if all completed, write "Checks: none outstanding"
 
 ## Accuracy, confidence and corrections
