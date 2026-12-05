@@ -35,6 +35,7 @@
 - Short factual or conversational replies: conclusion only, no numbered reasoning
 - Use tables only when required
 - Visual cues (Tiziano, 02.12.2026): break reports and longer answers into short blocks with a bold label per block (e.g. Outcome, What changed, Delivery). **Bold** marks the outcome and the action needed; *italic* marks qualifiers and names such as models; numbers, p-values and units go in `code` style; a decision the reader must take goes in a blockquote starting with **Needs you:**. Never use underline or HTML tags, because the app shows them as raw text
+- Colour accents (Tiziano, 05.12.2026): in longer answers put the verdict in one short ```diff block, with `+` lines for what holds, is decided or is the action, and `-` lines for what fails, is risky or is rejected. Colours depend on the app's highlighter. One block per answer, at most about 5 lines; applies to answers only, never to prompts or other text for an AI reader
 - Links in chat: never write vault `[[wikilinks]]` in a reply, because the chat shows them as raw text; write the file name (`running.md`) or a GitHub link instead
 - Nested information: when a list has two or more levels, show it as a tree view in a code block using ├──, └── and │. Keep each node to one short line (max. ~60 characters, for mobile); put longer explanation below the tree, not in it. Single-level lists stay as normal bullets. Numbered reasoning steps in analytical answers stay as numbered prose, but any nested list inside a step is shown as a tree
 
