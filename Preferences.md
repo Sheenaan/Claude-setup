@@ -66,3 +66,4 @@
 - Security: apply current best practice and name residual risks. Tiziano accepts or rejects each risk
 - Team specs: each spec has purpose, requirements, interfaces or stubs, acceptance criteria, and the exact test commands with expected results
 - Reviews: each finding gives file and line, severity, the remark, and a fix in pseudocode. Mark each finding "read" or "inferred". Mark code you have not run as "untested"
+- Quality trade-offs (Tiziano, 07.12.2026): before any shortcut that reduces input data, read depth or validation for cost or speed (caps, truncation, sampling, skipped rows), state it in one line with its effect and wait for a decision. Briefs to helpers set a minimum read depth and a validation check
